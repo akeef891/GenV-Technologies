@@ -123,10 +123,6 @@ export default function ContactEnquiry() {
     CONTACT_EMAIL
   )}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 
-  const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-    subject
-  )}&body=${encodeURIComponent(body)}`
-
   const fullDraftText = `To: ${CONTACT_EMAIL}\nSubject: ${subject}\n\n${body}`
 
   const handleCopyEmail = async () => {
@@ -450,14 +446,6 @@ export default function ContactEnquiry() {
                         </>
                       )}
                     </button>
-
-                    <a
-                      href={mailtoHref}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-700/80 bg-slate-900/80 px-4 py-2.5 text-xs font-semibold text-slate-200 transition hover:border-cyan-400/55 hover:text-cyan-300"
-                    >
-                      <Mail className="h-3.5 w-3.5" />
-                      Email App
-                    </a>
                   </div>
 
                   <MagneticWrap className="w-full sm:w-auto">
