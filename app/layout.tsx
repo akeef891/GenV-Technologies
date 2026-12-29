@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "GenV Technologies — Turning Ideas Into Digital Experiences",
     description:
-      "We design and develop modern websites, web applications and digital products that help businesses move forward.",
+      "We design and develop modern websites, web applications and digital products that help businesses move forward",
   },
   robots: {
     index: true,
