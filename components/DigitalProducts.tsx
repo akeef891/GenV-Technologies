@@ -31,7 +31,7 @@ export default function DigitalProducts() {
   return (
     <section
       id="products"
-      className="relative overflow-hidden bg-navy-950/75 py-28"
+      className="relative overflow-hidden bg-navy-950/75 py-20 sm:py-28"
     >
       <div
         aria-hidden="true"

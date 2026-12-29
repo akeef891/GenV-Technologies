@@ -47,7 +47,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden bg-navy-950/75 py-28"
+      className="relative overflow-hidden bg-navy-950/75 py-20 sm:py-28"
     >
       {/* Subtle architectural dot backdrop */}
       <div

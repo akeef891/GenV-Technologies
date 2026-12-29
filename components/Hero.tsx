@@ -37,7 +37,7 @@ export default function Hero() {
     <section
       id="hero"
       ref={sectionRef}
-      className="relative flex min-h-screen items-center overflow-hidden bg-navy-950 pb-20 pt-28"
+      className="relative flex min-h-[100svh] items-center overflow-hidden bg-navy-950 pb-16 pt-24 sm:pb-20 sm:pt-28"
     >
       {/* Layered atmospheric aurora glows */}
       <div
@@ -92,7 +92,7 @@ export default function Hero() {
               delay: 0.08,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="mb-7 text-balance font-display text-5xl font-bold leading-[1.06] tracking-tight text-white sm:text-6xl lg:text-7xl"
+            className="mb-6 text-balance font-display text-[2.5rem] font-bold leading-[1.08] tracking-tight text-white sm:mb-7 sm:text-6xl lg:text-7xl"
           >
             Turning Ideas Into{" "}
             <span className="text-gradient-shimmer inline-block">
@@ -109,7 +109,7 @@ export default function Hero() {
               delay: 0.24,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="mb-10 max-w-xl text-lg leading-relaxed text-slate-300/95 sm:text-xl"
+            className="mb-8 max-w-xl text-base leading-relaxed text-slate-300/95 sm:mb-10 sm:text-xl"
           >
             We design and develop modern websites, web applications and digital
             products that help businesses move forward.

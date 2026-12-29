@@ -89,7 +89,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden border-y border-slate-800/50 bg-surface/90 py-28"
+      className="relative overflow-hidden border-y border-slate-800/50 bg-surface/90 py-20 sm:py-28"
     >
       <div
         aria-hidden="true"
