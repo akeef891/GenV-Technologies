@@ -135,11 +135,19 @@ export default function ContactEnquiry() {
     }
   }
 
+  const resetForm = () => {
+    setName("")
+    setCompany("")
+    setMessage("")
+    setSelectedService(serviceOptions[0])
+  }
+
   const handleCopyDraft = async () => {
     try {
       await navigator.clipboard.writeText(fullDraftText)
       setCopiedDraft(true)
       setError(null)
+      resetForm()
       setFeedback("Draft copied to clipboard — paste it into any email app!")
       setTimeout(() => {
         setCopiedDraft(false)
@@ -159,6 +167,7 @@ export default function ContactEnquiry() {
     }
     setError(null)
     window.open(gmailHref, "_blank", "noopener,noreferrer")
+    resetForm()
     setFeedback("Gmail compose opened in a new tab with your project brief pre-filled.")
     setTimeout(() => setFeedback(null), 5000)
   }
